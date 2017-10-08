@@ -22,6 +22,6 @@ server-ip替换为UOJ的docker容器映射到主机上的地址或docker容器�
 
 然后执行：`cd uoj/1`进入源代码目录。
 
-然后执行：`svn add . --force && svn commit -m "Update"`来提交更改。
+最后执行：`svn add . --force && svn commit -m "Update"`来提交更改。
 
-最后使用`docker exec`命令进入UOJ容器内，在/var/www/uoj目录下执行`svn cleanup && svn update`来更新源代码，UOJ-Edited就安装完成了，如果在使用过程中发现OJ部分内容没有更改，请使用Ctrl+F5进行强制刷新。
+UOJ-Edited就安装完成了，如果在使用过程中发现OJ部分内容没有更改，请使用Ctrl+F5进行强制刷新。

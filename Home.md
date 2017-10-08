@@ -1,5 +1,3 @@
-# UOJ-Edited
-
 [迁移指南](https://github.com/BIDGroup/UOJ-Edited/wiki/迁移指南)
 
 [特性](https://github.com/BIDGroup/UOJ-Edited/wiki/特性)

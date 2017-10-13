@@ -2,4 +2,6 @@
 
 [特性](https://github.com/BIDGroup/UOJ-Edited/wiki/特性)
 
-UOJ-Edited是基于[UniversalOJ/UOJ-System](https://github.com/UniversalOJ/UOJ-System)的二次开发项目。
+[设置用户信息](https://github.com/BIDGroup/UOJ-Edited/wiki/设置用户信息)
+
+[“图床”使用指南](https://github.com/BIDGroup/UOJ-Edited/wiki/“图床”使用指南)

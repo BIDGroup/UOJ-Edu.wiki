@@ -1,6 +1,6 @@
 ## If you have installed a  [UOJ-System](https://github.com/Universaloj/UOJ-System) or [uoj](https://github.com/vfleaking/uoj) before
 
-Please read [transfer guide](https://github.com/BIDGroup/UOJ-Edu/wiki/transfer_guide).
+Please read [transfer guide](https://github.com/BIDGroup/UOJ-Edu/wiki/transfer-guide).
 
 ## If you want to install a completely new UOJ-edu
 

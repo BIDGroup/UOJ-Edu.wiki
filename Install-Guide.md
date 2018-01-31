@@ -4,7 +4,7 @@ Please read [Transfer Guide](https://github.com/BIDGroup/UOJ-Edu/wiki/Transfer-G
 
 ## If you want to install a completely new UOJ-edu
 
-Use the command `docker run --name uoj -dit -p 80:80 -p 3690:3690 --cap-add SYS_PTRACE BIDGroup/uoj-edu` to install.
+Use the command `docker run --name uoj -dit -p 80:80 -p 3690:3690 --cap-add SYS_PTRACE bidgroup/uoj-edu-image` to install.
 
 The install speed depends on your network status. And after installation, You may need more 20 to 40 minutes (even more) to wait for the svn sync.
 
